@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="bn">
 <head>
   <meta charset="UTF-8">
@@ -24,6 +23,7 @@
     }
     .card {
       background: rgba(255, 255, 255, 0.08);
+      -webkit-backdrop-filter: blur(12px);
       backdrop-filter: blur(12px);
       border: 1px solid rgba(255, 215, 0, 0.3);
       border-radius: 20px;
@@ -109,8 +109,15 @@
       font-weight: 700;
       transition: transform 0.2s ease, opacity 0.2s ease;
     }
+    .btn:hover {
+      opacity: 0.92;
+    }
     .btn:active {
       transform: scale(0.97);
+    }
+    .btn-menu {
+      background: linear-gradient(90deg, #ff9a00, #ff5e00);
+      color: #ffffff;
     }
     .btn-whatsapp {
       background: #25D366;
@@ -156,7 +163,10 @@
     </div>
 
     <div class="btn-group">
-      <a class="btn btn-whatsapp" href="https://wa.me/919474652115?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20Skytouch%20Roof%20Top%20Restaurant-%E0%A6%8F%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%20%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank">
+      <a class="btn btn-menu" href="https://www.theskytouch.co.in/menu.html" target="_blank" rel="noopener noreferrer">
+        📖 আমাদের মেনু দেখুন (View Menu)
+      </a>
+      <a class="btn btn-whatsapp" href="https://wa.me/919474652115?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20Skytouch%20Roof%20Top%20Restaurant-%E0%A6%8F%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%20%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%8F%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener noreferrer">
         💬 WhatsApp-এ বুকিং / যোগাযোগ করুন
       </a>
       <a class="btn btn-call" href="tel:+919474652115">
