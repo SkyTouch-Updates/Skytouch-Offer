@@ -87,13 +87,30 @@
       margin: 18px 0;
     }
     .location-box {
+      display: block;
+      text-decoration: none;
       background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(255, 215, 0, 0.25);
       border-radius: 12px;
       padding: 14px;
       margin-bottom: 22px;
       font-size: 0.98rem;
       line-height: 1.6;
       color: #f1f1f1;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .location-box:hover {
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .location-box:active {
+      transform: scale(0.98);
+    }
+    .map-hint {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.85rem;
+      color: #ffd700;
+      font-weight: 600;
     }
     .btn-group {
       display: flex;
@@ -156,11 +173,12 @@
 
     <p class="tagline">আপনার আনন্দের মুহূর্তগুলির সঙ্গী হতে আমরা প্রস্তুত।</p>
 
-    <div class="location-box">
+    <a class="location-box" href="https://www.google.com/maps/place/Sky+Touch,+695,+Library+Para,+Birnagar,+West+Bengal+741127/@23.2403022,88.5572734,19z/data=!4m6!3m5!1s0x39f8dbd059df02f9:0x244b38c2e0b27283!8m2!3d23.2400482!4d88.5570493!16s%2Fg%2F11lnpmrvs0?utm_campaign=ml-ardl&g_ep=Eg1tbF8yMDI2MTIxNV8wIOC7DCoASAJQAQ%3D%3D" target="_blank" rel="noopener noreferrer">
       📍 <strong>SKYTOUCH ROOF TOP RESTAURANT</strong><br>
       LIBRARY MORE, BIRNAGAR, NADIA<br>
       📞 যোগাযোগ: <strong>9474652115</strong>
-    </div>
+      <span class="map-hint">🗺️ Google Maps-এ লোকেশন দেখতে ট্যাপ করুন</span>
+    </a>
 
     <div class="btn-group">
       <a class="btn btn-menu" href="https://www.theskytouch.co.in/menu.html" target="_blank" rel="noopener noreferrer">
